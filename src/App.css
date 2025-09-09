@@ -1,0 +1,93 @@
+body {
+  background-color: #252d4a;
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  background-color: #252d4a;
+  width: 450px;
+  min-height: 200px;
+  height: min-content;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 10px 10px 42px 0px rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: space-evenly;
+  color: white;
+}
+
+/* Question Section */
+.question-section {
+  width: 100%;
+  position: relative;
+}
+
+.question-count {
+  margin-bottom: 20px;
+}
+
+.question-count span {
+  font-size: 28px;
+}
+
+.question-text {
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+/* Answer Section */
+.answer-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.answer-section button {
+  width: 100%;
+  font-size: 16px;
+  color: #ffffff;
+  background-color: #252d4a;
+  border-radius: 15px;
+  display: flex;
+  padding: 10px;
+  margin: 5px 0;
+  justify-content: flex-start;
+  align-items: center;
+  border: 1px solid #7c89a8;
+  cursor: pointer;
+}
+
+.answer-section button:hover {
+  background-color: #555e7d;
+}
+
+.answer-section button:focus {
+  outline: none;
+}
+
+/* Score Section */
+.score-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  text-align: center;
+}
+
+.score-section button {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #ffffff;
+  background-color: #2e8b57;
+  border-radius: 15px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
